@@ -1,0 +1,17 @@
+### Test Home
+GET http://127.0.0.1:5000/
+
+### Create Firefly
+POST http://127.0.0.1:5000/organism/create
+Content-Type: application/json
+
+{
+  "species": "firefly",
+  "name": "Sparky"
+}
+
+### List All Organisms
+GET http://127.0.0.1:5000/organisms/list
+
+### Get Flash Pattern for Sparky (use your organism ID)
+GET http://127.0.0.1:5000/organism/cc45fd67/flash-pattern?duration=3&samples=50
